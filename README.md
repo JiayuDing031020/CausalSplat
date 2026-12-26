@@ -1,6 +1,6 @@
 # [MM 2026] CausalSplat: Towards Comprehensive Hierarchical Reasoning in 3D Gaussian Splatting
 
-[Project Page](https://inkmind-ai.github.io/CausalSplat/)
+[Project Page](https://jiayuding031020.github.io/CausalSplat/)
 
 
 ## Installation
@@ -8,7 +8,7 @@
 Requires Linux, an NVIDIA GPU, CUDA-enabled PyTorch, and a compatible CUDA toolkit and C++ compiler.
 
 ```bash
-git clone https://github.com/InkMind-AI/CausalSplat.git
+git clone https://github.com/JiayuDing031020/CausalSplat.git
 cd CausalSplat
 conda create -n causalsplat python=3.10 -y
 conda activate causalsplat
